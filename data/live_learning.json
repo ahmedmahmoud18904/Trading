@@ -1,0 +1,12 @@
+{
+ "n": 0,
+ "active": false,
+ "prob_factor": 1.0,
+ "exp_shift": 0.0,
+ "min": 100,
+ "pred_prob": null,
+ "real_hit": null,
+ "pred_exp": null,
+ "real_net": null,
+ "updated": "2026-12-13 00:03"
+}

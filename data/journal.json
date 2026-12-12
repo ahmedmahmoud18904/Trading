@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-12-10",
+  "rank": 1,
+  "symbol": "GTWL",
+  "prob": 0.32133832273019314,
+  "price_2pm": 49.0,
+  "verdict": "🟢 صالح",
+  "recorded_at": "2026-12-11 02:46"
+ },
+ {
+  "date": "2026-12-10",
+  "rank": 2,
+  "symbol": "MPCO",
+  "prob": 0.31176873125529303,
+  "price_2pm": 2.22,
+  "verdict": "🟢 صالح",
+  "recorded_at": "2026-12-11 02:46"
+ },
+ {
+  "date": "2026-12-10",
+  "rank": 3,
+  "symbol": "HBCO",
+  "prob": 0.30932048621186387,
+  "price_2pm": 9.13,
+  "verdict": "🟢 صالح",
+  "recorded_at": "2026-12-11 02:46"
+ },
+ {
+  "date": "2026-12-10",
+  "rank": 4,
+  "symbol": "TANM",
+  "prob": 0.3089100859420353,
+  "price_2pm": 5.9,
+  "verdict": "🟡 راقب",
+  "recorded_at": "2026-12-11 02:46"
+ },
+ {
+  "date": "2026-12-10",
+  "rank": 5,
+  "symbol": "MBEG",
+  "prob": 0.30697524003213944,
+  "price_2pm": 6.17,
+  "verdict": "🟡 راقب",
+  "recorded_at": "2026-12-11 02:46"
+ }
+]

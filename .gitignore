@@ -1,43 +1,25 @@
+# ريبو خاص — كل حاجة بتترفع (بيانات، صفقات، سجل، أخبار، نسخ احتياطية)
+
 # بايثون
 __pycache__/
 *.pyc
 .venv/
 venv/
 
-# البيانات بتتنزل بـ fetch_all.py (≈ 160MB) — مش بتترفع
-data/*.pkl
+# ملفات تشغيل بتتغيّر كل دقيقة (ملهاش لازمة)
+*.tmp
+data/.refresh.lock
+data/bot.alive
 research/cache/
 
-# ملفات شخصية: صفقاتك وسجل الترشيحات بتاعك
-data/trades.json
-data/journal.json
-
-# سرّي: فيه توكن بوت تليجرام — ممنوع يترفع
+# سرّي: فيه توكن بوت تليجرام
 data/settings.json
-
-# أرشيف الأخبار وملفات التشغيل (بتتعمل لوحدها على كل جهاز)
-data/news/
-data/news_raw/
-data/news_polled.txt
-data/alerts_sent.json
-data/.refresh.lock
-data/bot_pending.json
-data/bot.alive
-data/today_picks.json
-data/*.bak.json
-backups/
-*.tmp
-
-# متفرقات
-*.log
-.DS_Store
-Thumbs.db
-txt.txt.txt
+data/settings.bak.json
 .streamlit/secrets.toml
-
-data/live_learning.json
-data/worker_last_run.txt
+# النسخ اليومية جواها نسخة من settings.json (التوكن) — والصفقات والسجل مترفوعين أصلًا
+backups/*.zip
 
 # إعدادات محلية
 .claude/
-setup_wake.ps1.bak
+.DS_Store
+Thumbs.db
