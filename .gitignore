@@ -1,0 +1,43 @@
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# البيانات بتتنزل بـ fetch_all.py (≈ 160MB) — مش بتترفع
+data/*.pkl
+research/cache/
+
+# ملفات شخصية: صفقاتك وسجل الترشيحات بتاعك
+data/trades.json
+data/journal.json
+
+# سرّي: فيه توكن بوت تليجرام — ممنوع يترفع
+data/settings.json
+
+# أرشيف الأخبار وملفات التشغيل (بتتعمل لوحدها على كل جهاز)
+data/news/
+data/news_raw/
+data/news_polled.txt
+data/alerts_sent.json
+data/.refresh.lock
+data/bot_pending.json
+data/bot.alive
+data/today_picks.json
+data/*.bak.json
+backups/
+*.tmp
+
+# متفرقات
+*.log
+.DS_Store
+Thumbs.db
+txt.txt.txt
+.streamlit/secrets.toml
+
+data/live_learning.json
+data/worker_last_run.txt
+
+# إعدادات محلية
+.claude/
+setup_wake.ps1.bak

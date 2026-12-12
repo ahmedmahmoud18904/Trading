@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=2,<3
+lightgbm
+scikit-learn
+plotly
+streamlit>=1.40
+pillow<13
+requests
+yfinance
+websocket-client

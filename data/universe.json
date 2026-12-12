@@ -1,0 +1,943 @@
+{
+ "updated": "2026-12-12 04:19:02.030227+02:00",
+ "stocks": [
+  {
+   "symbol": "ORAS",
+   "desc": "Orascom Construction Plc",
+   "value_mn": 201.9,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "CRST",
+   "desc": "Creast Mark For Contracting And Real Estate Development",
+   "value_mn": 265.1,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "MPCO",
+   "desc": "Mansourah Poultry Co.",
+   "value_mn": 122.8,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "ETEL",
+   "desc": "Telecom Egypt",
+   "value_mn": 406.5,
+   "sector": "Communications",
+   "industry": "Major Telecommunications"
+  },
+  {
+   "symbol": "COMI",
+   "desc": "Commercial International Bank - Egypt (CIB) S.A.E.",
+   "value_mn": 340.1,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "MTIE",
+   "desc": "MM Group for Industry & International Trade",
+   "value_mn": 35.3,
+   "sector": "Distribution Services",
+   "industry": "Electronics Distributors"
+  },
+  {
+   "symbol": "AMII",
+   "desc": "Arabian Metal Industries and Industrial Investments",
+   "value_mn": 42.2,
+   "sector": "Producer Manufacturing",
+   "industry": "Building Products"
+  },
+  {
+   "symbol": "CCAP",
+   "desc": "QALA For Financial Investments",
+   "value_mn": 287.8,
+   "sector": "Finance",
+   "industry": "Investment Managers"
+  },
+  {
+   "symbol": "TMGH",
+   "desc": "Talaat Moustafa Group Holding",
+   "value_mn": 278.0,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "INFI",
+   "desc": "Ismailia National Food Industries",
+   "value_mn": 70.5,
+   "sector": "Consumer Non-Durables",
+   "industry": "Food: Specialty/Candy"
+  },
+  {
+   "symbol": "MPCI",
+   "desc": "Memphis Pharmaceutical & Chemical Industries",
+   "value_mn": 101.7,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Major"
+  },
+  {
+   "symbol": "GBCO",
+   "desc": "GB Corp",
+   "value_mn": 78.8,
+   "sector": "Distribution Services",
+   "industry": "Wholesale Distributors"
+  },
+  {
+   "symbol": "ISPH",
+   "desc": "Ibnsina Pharma",
+   "value_mn": 54.2,
+   "sector": "Distribution Services",
+   "industry": "Medical Distributors"
+  },
+  {
+   "symbol": "POUL",
+   "desc": "Cairo Poultry Co.",
+   "value_mn": 82.5,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "ARCC",
+   "desc": "Arabian Cement Company",
+   "value_mn": 27.5,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "ARAB",
+   "desc": "Arab Developers Holding",
+   "value_mn": 97.6,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ACAMD",
+   "desc": "Arab Co. for Asset Management & Development",
+   "value_mn": 74.1,
+   "sector": "Finance",
+   "industry": "Investment Managers"
+  },
+  {
+   "symbol": "GIHD",
+   "desc": "Gharbia Islamic Housing Development",
+   "value_mn": 18.9,
+   "sector": "Consumer Durables",
+   "industry": "Homebuilding"
+  },
+  {
+   "symbol": "AMES",
+   "desc": "Alexandria New Medical Center Co.",
+   "value_mn": 186.3,
+   "sector": "Health Services",
+   "industry": "Hospital/Nursing Management"
+  },
+  {
+   "symbol": "ABUK",
+   "desc": "Abou Kir Fertilizers & Chemical Industries Co.",
+   "value_mn": 148.3,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "SAUD",
+   "desc": "Al Baraka Bank Egypt",
+   "value_mn": 24.7,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "HRHO",
+   "desc": "EFG Holding S.A.E.",
+   "value_mn": 130.3,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "MFPC",
+   "desc": "Misr Fertilizers Production Company MOPCO",
+   "value_mn": 148.0,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "SKPC",
+   "desc": "Sidi Kerir Petrochemicals",
+   "value_mn": 36.3,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Specialty"
+  },
+  {
+   "symbol": "MBEG",
+   "desc": "MB for Engineering & Contracting",
+   "value_mn": 40.6,
+   "sector": "Distribution Services",
+   "industry": "Wholesale Distributors"
+  },
+  {
+   "symbol": "FWRY",
+   "desc": "Fawry For Banking Technology And Electronic Payment",
+   "value_mn": 111.9,
+   "sector": "Technology Services",
+   "industry": "Packaged Software"
+  },
+  {
+   "symbol": "KORA",
+   "desc": "KORRA",
+   "value_mn": 181.6,
+   "sector": "Utilities",
+   "industry": "Electric Utilities"
+  },
+  {
+   "symbol": "AMOC",
+   "desc": "Alexandria Mineral Oils Co.",
+   "value_mn": 108.2,
+   "sector": "Energy Minerals",
+   "industry": "Oil Refining/Marketing"
+  },
+  {
+   "symbol": "BIOC",
+   "desc": "GlaxoSmithKline S.A.E.",
+   "value_mn": 149.5,
+   "sector": "Distribution Services",
+   "industry": "Medical Distributors"
+  },
+  {
+   "symbol": "AMER",
+   "desc": "Amer Group Holding",
+   "value_mn": 81.0,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ORHD",
+   "desc": "Orascom Development Egypt (S.A.E)",
+   "value_mn": 101.7,
+   "sector": "Consumer Durables",
+   "industry": "Homebuilding"
+  },
+  {
+   "symbol": "LUTS",
+   "desc": "Lotus For Agricultural Investments And Development",
+   "value_mn": 53.7,
+   "sector": "Finance",
+   "industry": "Financial Conglomerates"
+  },
+  {
+   "symbol": "PHDC",
+   "desc": "Palm Hills Development Co.",
+   "value_mn": 124.4,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "GTWL",
+   "desc": "Golden Textiles & Clothes Wool",
+   "value_mn": 248.3,
+   "sector": "Process Industries",
+   "industry": "Textiles"
+  },
+  {
+   "symbol": "EAST",
+   "desc": "Eastern Company",
+   "value_mn": 260.1,
+   "sector": "Consumer Non-Durables",
+   "industry": "Tobacco"
+  },
+  {
+   "symbol": "ADRI",
+   "desc": "Arab Development & Real Estate Investment",
+   "value_mn": 35.7,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "CCRS",
+   "desc": "Gulf Canadian Real Estate Investment Co.",
+   "value_mn": 25.3,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "TAQA",
+   "desc": "TAQA Arabia",
+   "value_mn": 10.2,
+   "sector": "Utilities",
+   "industry": "Electric Utilities"
+  },
+  {
+   "symbol": "RAYA",
+   "desc": "Raya Holding for Financial Investments SAE",
+   "value_mn": 43.8,
+   "sector": "Technology Services",
+   "industry": "Information Technology Services"
+  },
+  {
+   "symbol": "NIPH",
+   "desc": "El-Nile Co. for Pharmaceuticals & Chemical Industries",
+   "value_mn": 109.4,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Major"
+  },
+  {
+   "symbol": "ORWE",
+   "desc": "Oriental Weavers Carpet",
+   "value_mn": 16.4,
+   "sector": "Consumer Durables",
+   "industry": "Home Furnishings"
+  },
+  {
+   "symbol": "ZMID",
+   "desc": "Zahraa Maadi Investment & Development",
+   "value_mn": 81.6,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "COPR",
+   "desc": "Cooper for Commercial Investment & Real Estate Development",
+   "value_mn": 37.5,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ETRS",
+   "desc": "Egyptian Transport And Commercial Services Co. (Egytrans Nosco)",
+   "value_mn": 17.8,
+   "sector": "Transportation",
+   "industry": "Other Transportation"
+  },
+  {
+   "symbol": "NCCW",
+   "desc": "Nasr Co. for Civil Works",
+   "value_mn": 20.0,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "KABO",
+   "desc": "El Nasr Clothing & Textiles Co.",
+   "value_mn": 25.1,
+   "sector": "Consumer Non-Durables",
+   "industry": "Apparel/Footwear"
+  },
+  {
+   "symbol": "JUFO",
+   "desc": "Juhayna Food Industries",
+   "value_mn": 23.2,
+   "sector": "Consumer Non-Durables",
+   "industry": "Food: Meat/Fish/Dairy"
+  },
+  {
+   "symbol": "HDBK",
+   "desc": "Housing & Development Bank",
+   "value_mn": 43.5,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "AIFI",
+   "desc": "Atlas for Investment & Food Industries SAE",
+   "value_mn": 36.2,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "BTFH",
+   "desc": "Beltone Holding",
+   "value_mn": 83.9,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "SUGR",
+   "desc": "Delta Sugar",
+   "value_mn": 27.6,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "BQDC",
+   "desc": "Banque du Caire",
+   "value_mn": 210.2,
+   "sector": "Finance",
+   "industry": "Major Banks"
+  },
+  {
+   "symbol": "HELI",
+   "desc": "Heliopolis Housing",
+   "value_mn": 56.2,
+   "sector": "Consumer Durables",
+   "industry": "Homebuilding"
+  },
+  {
+   "symbol": "BONY",
+   "desc": "Bonyan for Development and Trade",
+   "value_mn": 20.5,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "OIH",
+   "desc": "Orascom Investment Holding SAE",
+   "value_mn": 33.4,
+   "sector": "Communications",
+   "industry": "Wireless Telecommunications"
+  },
+  {
+   "symbol": "RUBX",
+   "desc": "Rubex International for Plastic & Acrylic Manufacturing",
+   "value_mn": 34.7,
+   "sector": "Consumer Durables",
+   "industry": "Home Furnishings"
+  },
+  {
+   "symbol": "ATQA",
+   "desc": "Misr National Steel",
+   "value_mn": 46.9,
+   "sector": "Producer Manufacturing",
+   "industry": "Metal Fabrication"
+  },
+  {
+   "symbol": "VLMRA",
+   "desc": "Valmore Holding",
+   "value_mn": 56.1,
+   "sector": "Finance",
+   "industry": "Financial Conglomerates"
+  },
+  {
+   "symbol": "AMIA",
+   "desc": "Arab Moltaqa Investments Company",
+   "value_mn": 11.1,
+   "sector": "Finance",
+   "industry": "Finance/Rental/Leasing"
+  },
+  {
+   "symbol": "AALR",
+   "desc": "General Co. for Land Reclamation Development & Reconstruction",
+   "value_mn": 13.1,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "EGAL",
+   "desc": "Egypt Aluminum",
+   "value_mn": 60.3,
+   "sector": "Non-Energy Minerals",
+   "industry": "Aluminum"
+  },
+  {
+   "symbol": "SVCE",
+   "desc": "South Valley Cement Co.",
+   "value_mn": 53.3,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "EFID",
+   "desc": "Edita Food Industries SAE",
+   "value_mn": 43.5,
+   "sector": "Consumer Non-Durables",
+   "industry": "Food: Specialty/Candy"
+  },
+  {
+   "symbol": "ELSH",
+   "desc": "El-Shams Housing & Development SA",
+   "value_mn": 13.8,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "CLHO",
+   "desc": "Cleopatra Hospital Company",
+   "value_mn": 29.0,
+   "sector": "Health Services",
+   "industry": "Hospital/Nursing Management"
+  },
+  {
+   "symbol": "SCEM",
+   "desc": "Sinai Cement Co.",
+   "value_mn": 47.5,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "TYCN",
+   "desc": "Tycoon Holding Company For Financial Investments",
+   "value_mn": 21.4,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "SNFC",
+   "desc": "Sharkia National Food",
+   "value_mn": 11.3,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "EFIH",
+   "desc": "e-finance for Digital and Financial Investments S.A.E.",
+   "value_mn": 53.5,
+   "sector": "Technology Services",
+   "industry": "Packaged Software"
+  },
+  {
+   "symbol": "OCDI",
+   "desc": "Six of October Development & Investment (SODIC)",
+   "value_mn": 27.7,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ZEOT",
+   "desc": "Extracted Oils & Derivatives Co.",
+   "value_mn": 17.9,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "PHAR",
+   "desc": "Egyptian International Pharmaceutical Industries Co.",
+   "value_mn": 46.9,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Other"
+  },
+  {
+   "symbol": "ISMA",
+   "desc": "Ismailia Misr Poultry",
+   "value_mn": 10.0,
+   "sector": "Process Industries",
+   "industry": "Agricultural Commodities/Milling"
+  },
+  {
+   "symbol": "MAAL",
+   "desc": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+   "value_mn": 28.9,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ATLC",
+   "desc": "Al Tawfeek Leasing Company-A.T.LEASE",
+   "value_mn": 12.5,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "SDTI",
+   "desc": "Sharm Dreams Co. for Tourism Investment",
+   "value_mn": 24.4,
+   "sector": "Consumer Services",
+   "industry": "Hotels/Resorts/Cruise lines"
+  },
+  {
+   "symbol": "TANM",
+   "desc": "Tanmiya for Real Estate Investment",
+   "value_mn": 16.1,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "MICH",
+   "desc": "Misr Chemical Industries Ltd.",
+   "value_mn": 11.3,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Specialty"
+  },
+  {
+   "symbol": "SWDY",
+   "desc": "El Sewedy Electric Company",
+   "value_mn": 42.7,
+   "sector": "Producer Manufacturing",
+   "industry": "Electrical Products"
+  },
+  {
+   "symbol": "ADIB",
+   "desc": "Abu Dhabi Islamic Bank-Egypt",
+   "value_mn": 58.9,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "EGTS",
+   "desc": "Egyptian for Tourism Resorts",
+   "value_mn": 20.8,
+   "sector": "Utilities",
+   "industry": "Electric Utilities"
+  },
+  {
+   "symbol": "COSG",
+   "desc": "Cairo Oils & Soap",
+   "value_mn": 15.6,
+   "sector": "Consumer Non-Durables",
+   "industry": "Household/Personal Care"
+  },
+  {
+   "symbol": "OFH",
+   "desc": "O B Financial Holding",
+   "value_mn": 15.8,
+   "sector": "Finance",
+   "industry": "Financial Conglomerates"
+  },
+  {
+   "symbol": "CERA",
+   "desc": "Arab Ceramic Co. - Ceramica Remas",
+   "value_mn": 29.3,
+   "sector": "Producer Manufacturing",
+   "industry": "Building Products"
+  },
+  {
+   "symbol": "MBSC",
+   "desc": "Misr Beni Suef Cement Co. SAE",
+   "value_mn": 50.7,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "AIDC",
+   "desc": "Arabia for Investment and Development",
+   "value_mn": 17.3,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "AIH",
+   "desc": "Arabia Investments Holding SAE",
+   "value_mn": 35.9,
+   "sector": "Finance",
+   "industry": "Financial Conglomerates"
+  },
+  {
+   "symbol": "MCQE",
+   "desc": "Misr Cement Co. (Qena)",
+   "value_mn": 39.7,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "MCRO",
+   "desc": "Macro Group Pharmaceutical S.A.E.",
+   "value_mn": 39.4,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Major"
+  },
+  {
+   "symbol": "ELEC",
+   "desc": "Electro Cable Egypt",
+   "value_mn": 20.5,
+   "sector": "Producer Manufacturing",
+   "industry": "Electrical Products"
+  },
+  {
+   "symbol": "MASR",
+   "desc": "Madinet Masr for Housing & Development",
+   "value_mn": 23.2,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "AREH",
+   "desc": "Egyptian Real Estate Group",
+   "value_mn": 14.1,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "SIPC",
+   "desc": "Sabaa International Company for Pharmaceutial and Chemical Industry",
+   "value_mn": 25.9,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Major"
+  },
+  {
+   "symbol": "DTPP",
+   "desc": "Delta for Printing & Packaging",
+   "value_mn": 42.5,
+   "sector": "Process Industries",
+   "industry": "Containers/Packaging"
+  },
+  {
+   "symbol": "ICFC",
+   "desc": "International Co. for Fertilizers & Chemicals",
+   "value_mn": 38.6,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "IEEC",
+   "desc": "Industrial & Engineering Enterprises Co.",
+   "value_mn": 26.0,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "EGCH",
+   "desc": "Egyptian Chemical Industries",
+   "value_mn": 28.1,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "ASCM",
+   "desc": "ASEC Co. for Mining",
+   "value_mn": 20.4,
+   "sector": "Non-Energy Minerals",
+   "industry": "Construction Materials"
+  },
+  {
+   "symbol": "LCSW",
+   "desc": "Lecico Egypt SAE",
+   "value_mn": 19.1,
+   "sector": "Producer Manufacturing",
+   "industry": "Building Products"
+  },
+  {
+   "symbol": "KZPC",
+   "desc": "Kafr El Zayat Pesticides & Chemical Co.",
+   "value_mn": 11.5,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "UEGC",
+   "desc": "El-Saeed Contracting & Real Estate Investment Co. SCCD",
+   "value_mn": 21.1,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "ASPI",
+   "desc": "Aspire Capital Holding for Financial Investments",
+   "value_mn": 24.9,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "MPRC",
+   "desc": "Egyptian Media Production City",
+   "value_mn": 20.8,
+   "sector": "Consumer Services",
+   "industry": "Movies/Entertainment"
+  },
+  {
+   "symbol": "PRDC",
+   "desc": "Pioneers Properties for Urban Development",
+   "value_mn": 13.7,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "AFMC",
+   "desc": "Alexandria Flour Mills Co.",
+   "value_mn": 22.1,
+   "sector": "Retail Trade",
+   "industry": "Food Retail"
+  },
+  {
+   "symbol": "CANA",
+   "desc": "Suez Canal Bank SAE",
+   "value_mn": 19.2,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "GGCC",
+   "desc": "Giza General Contracting & Real Estate Investment",
+   "value_mn": 15.5,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "CAED",
+   "desc": "Cairo Educational Services",
+   "value_mn": 21.6,
+   "sector": "Consumer Services",
+   "industry": "Other Consumer Services"
+  },
+  {
+   "symbol": "GRCA",
+   "desc": "Grand Investment Capital",
+   "value_mn": 12.2,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "EEII",
+   "desc": "El Arabia Engineering Industries",
+   "value_mn": 14.3,
+   "sector": "Electronic Technology",
+   "industry": "Electronic Components"
+  },
+  {
+   "symbol": "DSCW",
+   "desc": "Dice Sports & Casual Wear Manufacturers SAE",
+   "value_mn": 11.7,
+   "sector": "Consumer Non-Durables",
+   "industry": "Apparel/Footwear"
+  },
+  {
+   "symbol": "SMFR",
+   "desc": "Samad Misr-EGYFERT",
+   "value_mn": 10.1,
+   "sector": "Distribution Services",
+   "industry": "Wholesale Distributors"
+  },
+  {
+   "symbol": "PRCL",
+   "desc": "General Co. for Ceramic & Porcelain Products",
+   "value_mn": 21.8,
+   "sector": "Retail Trade",
+   "industry": "Specialty Stores"
+  },
+  {
+   "symbol": "ACTF",
+   "desc": "Act Financial",
+   "value_mn": 15.7,
+   "sector": "Finance",
+   "industry": "Investment Banks/Brokers"
+  },
+  {
+   "symbol": "RMDA",
+   "desc": "Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda",
+   "value_mn": 21.5,
+   "sector": "Health Technology",
+   "industry": "Pharmaceuticals: Major"
+  },
+  {
+   "symbol": "GPIM",
+   "desc": "GPI For Urban Growth",
+   "value_mn": 23.3,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "AJWA",
+   "desc": "Ajwa for Food Industries Co. Egypt",
+   "value_mn": 60.4,
+   "sector": "Consumer Non-Durables",
+   "industry": "Food: Specialty/Candy"
+  },
+  {
+   "symbol": "EMFD",
+   "desc": "Emaar Misr for Development SAE",
+   "value_mn": 63.8,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "ELKA",
+   "desc": "El Kahera Housing",
+   "value_mn": 10.7,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "QNBE",
+   "desc": "Qatar National Bank",
+   "value_mn": 14.0,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "ISMQ",
+   "desc": "Iron & Steel for Mines & Quarries",
+   "value_mn": 10.7,
+   "sector": "Non-Energy Minerals",
+   "industry": "Steel"
+  },
+  {
+   "symbol": "DAPH",
+   "desc": "Development & Engineering Consultants",
+   "value_mn": 18.4,
+   "sector": "Finance",
+   "industry": "Real Estate Development"
+  },
+  {
+   "symbol": "EXPA",
+   "desc": "Export Development Bank of Egypt",
+   "value_mn": 14.6,
+   "sector": "Finance",
+   "industry": "Regional Banks"
+  },
+  {
+   "symbol": "TALM",
+   "desc": "Taaleem Management Services S.A.E",
+   "value_mn": 12.1,
+   "sector": "Consumer Services",
+   "industry": "Other Consumer Services"
+  },
+  {
+   "symbol": "VALU",
+   "desc": "U Consumer Finance S.A.E",
+   "value_mn": 10.4,
+   "sector": "Finance",
+   "industry": "Finance/Rental/Leasing"
+  },
+  {
+   "symbol": "ENGC",
+   "desc": "Industrial Engineering Co. for Construction & Development",
+   "value_mn": 14.8,
+   "sector": "Producer Manufacturing",
+   "industry": "Building Products"
+  },
+  {
+   "symbol": "KRDI",
+   "desc": "Al Khair River for Development Agriculture Investment and Environmental Services",
+   "value_mn": 20.7,
+   "sector": "Finance",
+   "industry": "Financial Conglomerates"
+  },
+  {
+   "symbol": "HBCO",
+   "desc": "Heibco for Commercial Investments & Real Estate Development",
+   "value_mn": 11.5,
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction"
+  },
+  {
+   "symbol": "INEG",
+   "desc": "Integrated Engineering Group S.A.E",
+   "value_mn": 20.0,
+   "sector": "Producer Manufacturing",
+   "industry": "Metal Fabrication"
+  },
+  {
+   "symbol": "NAPR",
+   "desc": "National Printing",
+   "value_mn": 11.5,
+   "sector": "Commercial Services",
+   "industry": "Commercial Printing/Forms"
+  },
+  {
+   "symbol": "MOED",
+   "desc": "Egyptian Modern Education Systems",
+   "value_mn": 12.0,
+   "sector": "Commercial Services",
+   "industry": "Miscellaneous Commercial Services"
+  },
+  {
+   "symbol": "EFIC",
+   "desc": "Egyptian Financial & Industrial Co.",
+   "value_mn": 18.0,
+   "sector": "Process Industries",
+   "industry": "Chemicals: Agricultural"
+  },
+  {
+   "symbol": "CIRA",
+   "desc": "Cairo For Investment And Real Estate Developments -CIRA Education",
+   "value_mn": 15.4,
+   "sector": "Consumer Services",
+   "industry": "Other Consumer Services"
+  },
+  {
+   "symbol": "EGREF",
+   "desc": "Egyptians Real Estate Fund",
+   "value_mn": 14.2,
+   "sector": "Miscellaneous",
+   "industry": "Investment Trusts/Mutual Funds"
+  }
+ ]
+}
